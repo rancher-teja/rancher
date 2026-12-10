@@ -78,8 +78,8 @@ github.com/prometheus/common v0.70.0 h1:bcpru3tWPVnxGnETLgOV5jbp/JRXgYEyv65CuBLA
 github.com/prometheus/common v0.70.0/go.mod h1:S/SFasQmgGiYH6C81LKCtYa8QACgthGg5zxL2udV7SY=
 github.com/prometheus/procfs v0.21.1 h1:GljZCt+zSTS+NZq88cyQ1LjZ+RCHp3uVuabBWA5+OJI=
 github.com/prometheus/procfs v0.21.1/go.mod h1:aB55Cww9pdSJVHk0hUf0inxWyyjPogFIjmHKYgMKmtY=
-github.com/rancher/aks-operator v1.16.1-rc.1 h1:TtTE9f4vEfTUFBcy6PnGE5/G/BFuqTfT5BBf1xLiRV0=
-github.com/rancher/aks-operator v1.16.1-rc.1/go.mod h1:3oUSUS47YSmxJJMv3dC9ywiV/k/zsUuClH6/iy9dOUk=
+github.com/rancher-teja/aks-operator v1.13.0-rc.1.0.20261211101858-a6165b3b9d89 h1:UPS2uILwi516x9zcfNr+Usm60D/561U8B0/FIWSIpd0=
+github.com/rancher-teja/aks-operator v1.13.0-rc.1.0.20261211101858-a6165b3b9d89/go.mod h1:+Remzg82xJ/cs5ZWxDSEr3rASwsVikq+xb1+ExUwTyk=
 github.com/rancher/ali-operator v1.16.1-rc.2 h1:VKIrkN2LQ6tidrVDH/iRZP3wE/Gn0UVVMFDyL88APkM=
 github.com/rancher/ali-operator v1.16.1-rc.2/go.mod h1:q3g+mosQY0Cm8mX2cDwOcMv0ZCx9hMTRVDiFj1CgemQ=
 github.com/rancher/eks-operator v1.16.1-rc.2 h1:il57jU1fv8jDKtAjcVIcyLOqcEPc/aLGuEDW6dn02Js=

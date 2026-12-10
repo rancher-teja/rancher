@@ -3,6 +3,7 @@ module github.com/rancher/rancher/pkg/apis
 go 1.27.4
 
 replace (
+	github.com/rancher/aks-operator => github.com/rancher-teja/aks-operator v1.13.0-rc.1.0.20261211101858-a6165b3b9d89
 	github.com/rancher/rancher/pkg/plan => ../plan
 	k8s.io/api => k8s.io/api v0.37.3
 	k8s.io/apiextensions-apiserver => k8s.io/apiextensions-apiserver v0.37.3

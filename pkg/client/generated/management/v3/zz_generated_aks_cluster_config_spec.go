@@ -2,12 +2,15 @@ package client
 
 const (
 	AKSClusterConfigSpecType                             = "aksClusterConfigSpec"
+	AKSClusterConfigSpecFieldAADAdminGroupObjectIDs      = "aadAdminGroupObjectIds"
 	AKSClusterConfigSpecFieldAuthBaseURL                 = "authBaseUrl"
+	AKSClusterConfigSpecFieldAuthMode                    = "authMode"
 	AKSClusterConfigSpecFieldAuthorizedIPRanges          = "authorizedIpRanges"
 	AKSClusterConfigSpecFieldAzureCredentialSecret       = "azureCredentialSecret"
 	AKSClusterConfigSpecFieldBaseURL                     = "baseUrl"
 	AKSClusterConfigSpecFieldClusterName                 = "clusterName"
 	AKSClusterConfigSpecFieldDNSPrefix                   = "dnsPrefix"
+	AKSClusterConfigSpecFieldDisableLocalAccounts        = "disableLocalAccounts"
 	AKSClusterConfigSpecFieldHTTPApplicationRouting      = "httpApplicationRouting"
 	AKSClusterConfigSpecFieldImported                    = "imported"
 	AKSClusterConfigSpecFieldKubernetesVersion           = "kubernetesVersion"
@@ -39,12 +42,15 @@ const (
 )
 
 type AKSClusterConfigSpec struct {
+	AADAdminGroupObjectIDs      []string          `json:"aadAdminGroupObjectIds,omitempty" yaml:"aadAdminGroupObjectIds,omitempty"`
 	AuthBaseURL                 *string           `json:"authBaseUrl,omitempty" yaml:"authBaseUrl,omitempty"`
+	AuthMode                    *string           `json:"authMode,omitempty" yaml:"authMode,omitempty"`
 	AuthorizedIPRanges          *[]string         `json:"authorizedIpRanges,omitempty" yaml:"authorizedIpRanges,omitempty"`
 	AzureCredentialSecret       string            `json:"azureCredentialSecret,omitempty" yaml:"azureCredentialSecret,omitempty"`
 	BaseURL                     *string           `json:"baseUrl,omitempty" yaml:"baseUrl,omitempty"`
 	ClusterName                 string            `json:"clusterName,omitempty" yaml:"clusterName,omitempty"`
 	DNSPrefix                   *string           `json:"dnsPrefix,omitempty" yaml:"dnsPrefix,omitempty"`
+	DisableLocalAccounts        **bool            `json:"disableLocalAccounts,omitempty" yaml:"disableLocalAccounts,omitempty"`
 	HTTPApplicationRouting      *bool             `json:"httpApplicationRouting,omitempty" yaml:"httpApplicationRouting,omitempty"`
 	Imported                    bool              `json:"imported,omitempty" yaml:"imported,omitempty"`
 	KubernetesVersion           *string           `json:"kubernetesVersion,omitempty" yaml:"kubernetesVersion,omitempty"`
