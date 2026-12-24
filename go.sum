@@ -614,8 +614,8 @@ github.com/rancher-teja/lasso v0.2.9-0.20261222045753-b60921826b46 h1:IrB4S/eGfD
 github.com/rancher-teja/lasso v0.2.9-0.20261222045753-b60921826b46/go.mod h1:NX3NmJjzMw1fq9fEdwIIojD7tYdMdh8OuM0NDz08V9g=
 github.com/rancher-teja/machine v0.15.1-0.20261222055441-702efec31145 h1:dcLHWkVM4XQ/AsRHx06QnHZuy+OgWzY/qinTtwBvIv4=
 github.com/rancher-teja/machine v0.15.1-0.20261222055441-702efec31145/go.mod h1:jJZ6G8LbWo9De2tsoTZeI1zX6eW8VUt/3zcV7tf8+Z0=
-github.com/rancher-teja/norman v0.9.3-0.20261222054806-698b00a2e5e4 h1:odSRQTBj5qWb5xX8NsBJZAH3H+kg6bKB+minoFd1nVA=
-github.com/rancher-teja/norman v0.9.3-0.20261222054806-698b00a2e5e4/go.mod h1:nm9J8VFEk3x2TgcEb/0KHWJZsKLClgcULMAjfBtRQuY=
+github.com/rancher-teja/norman v0.9.3-0.20261224111103-a195dc579292 h1:H9ltTXZ3/717+GiOLhMVqN6Kb8lcVxVInq7t2Hrn/1w=
+github.com/rancher-teja/norman v0.9.3-0.20261224111103-a195dc579292/go.mod h1:SH4n0GtaRcKg00IsqX9x4l7xDsFSzgx4OmrRHZzmyN8=
 github.com/rancher-teja/remotedialer-proxy v0.8.0-rc.2.0.20261222055825-0af9ea38fc81 h1:8SQ0gxaGwANXqftg5msGUaxnshP0xqMiKuekV39JxCI=
 github.com/rancher-teja/remotedialer-proxy v0.8.0-rc.2.0.20261222055825-0af9ea38fc81/go.mod h1:H8BnFFFB3ZEU3Ey6c8e86th/TA4IJz5rIz/oxSmNRUI=
 github.com/rancher-teja/shepherd v0.0.0-20261222115502-0c1bb5c2fc8d h1:2AyjiHyKDH2j2mS7+ZIp7znzsvbFz2KUQcaKpzNFNAQ=

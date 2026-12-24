@@ -16,7 +16,7 @@ replace (
 	github.com/rancher/gke-operator => github.com/rancher-teja/gke-operator v1.15.0-rc.1.0.20261222114443-d25930dfa5a9
 	github.com/rancher/lasso => github.com/rancher-teja/lasso v0.2.9-0.20261222045753-b60921826b46
 	github.com/rancher/machine => github.com/rancher-teja/machine v0.15.1-0.20261222055441-702efec31145
-	github.com/rancher/norman => github.com/rancher-teja/norman v0.9.3-0.20261222054806-698b00a2e5e4
+	github.com/rancher/norman => github.com/rancher-teja/norman v0.9.3-0.20261224111103-a195dc579292
 	github.com/rancher/rancher/pkg/apis => ./pkg/apis
 	github.com/rancher/rancher/pkg/client => ./pkg/client
 	github.com/rancher/rancher/pkg/plan => ./pkg/plan
